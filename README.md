@@ -8,7 +8,7 @@ A classic Snake game made with HTML, CSS, and vanilla JavaScript. Collect food, 
 
 The game is deployed on Netlify. Add your public site URL to this link:
 
-[**Play Snake Game**](YOUR_NETLIFY_URL_HERE)
+[**Play Snake Game**](https://github.com/sabarinathan1310/Snake-Game.git)
 
 ## Screenshot
 
