@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align:center;
+    background-color: #979797;
+}
+#gameBoard{
+    border: 3px solid #252D3A;
+}
+#msg{
+    margin-bottom:1em;
+}
+#score{
+    margin-top:1em;
+    font-size:2em;
+}
+html, body {
+  overflow: hidden;
+}
